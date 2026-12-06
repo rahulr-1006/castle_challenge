@@ -3,3 +3,6 @@ __pycache__/
 .pytest_cache/
 .claude/settings.local.json
 data/
+.DS_Store
+*.pyc
+.ipynb_checkpoints/
